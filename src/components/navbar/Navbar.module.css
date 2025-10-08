@@ -1,0 +1,28 @@
+
+.nav_bg_color{
+      background-color: #0e0e0e;
+      width: 100%;
+      padding: 5px 0 5px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 72px;
+   
+   
+}
+
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+nav a{
+    text-decoration: none;
+    color: #fff!important;
+    font-weight: 500;
+    font-size: 24px!important;
+}
