@@ -88,7 +88,7 @@ function ContactForm() {
         
 
         <div className={style.contact_image}>
-          <img src="/images/contact.svg" alt="contact image" />
+          <img src={`${import.meta.env.BASE_URL}images/contact.svg`} alt="contact image" />
         </div>
         
       </div>

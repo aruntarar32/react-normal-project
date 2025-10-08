@@ -12,7 +12,9 @@ const NavigationBar = () => {
 return (
     <Navbar expand="md" bg="dark" data-bs-theme="dark" className="bg-body-tertiary">
       <Container>
-        <Navbar.Brand href="#"><img src="/images/logo.png" alt="" /></Navbar.Brand>
+        <Navbar.Brand href="#">
+           <img src={`${import.meta.env.BASE_URL}images/logo.png`} alt="logo" />
+        </Navbar.Brand>
         <Navbar.Toggle aria-controls="navbarScroll" />
         <Navbar.Collapse id="navbarScroll">
           <Nav
